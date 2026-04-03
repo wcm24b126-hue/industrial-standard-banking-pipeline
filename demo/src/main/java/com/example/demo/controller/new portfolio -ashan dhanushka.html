@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashan Dhanushka | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-xl font-bold text-indigo-600 tracking-tight">Ashan<span class="text-slate-800">.</span></a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-slate-600 hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#projects" class="text-slate-600 hover:text-indigo-600 transition-colors">Projects</a>
+                    <a href="#contact" class="text-slate-600 hover:text-indigo-600 transition-colors">Contact</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-indigo-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200">
+            <a href="#about" class="block px-4 py-3 text-slate-600 hover:bg-slate-50">About</a>
+            <a href="#projects" class="block px-4 py-3 text-slate-600 hover:bg-slate-50">Projects</a>
+            <a href="#contact" class="block px-4 py-3 text-slate-600 hover:bg-slate-50">Contact</a>
+        </div>
+    </nav>
+
+    <section id="hero" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto text-center md:text-left flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Hi, I'm <span class="text-indigo-600">Ashan Dhanushka</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto md:mx-0">
+                    B.Tech Student in Web and Creative Media. I bridge the gap between robust software development and intuitive UI/UX design, building everything from enterprise banking APIs to immersive 3D environments.
+                </p>
+                <div class="flex justify-center md:justify-start gap-4">
+                    <a href="#projects" class="px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition-colors shadow-lg shadow-indigo-200">View My Work</a>
+                    <a href="https://github.com/ashandhanushka660" target="_blank" class="px-6 py-3 bg-white text-slate-700 font-semibold rounded-lg border border-slate-300 hover:border-slate-400 hover:bg-slate-50 transition-colors">GitHub</a>
+                </div>
+            </div>
+            <div class="flex-1 max-w-sm">
+                <div class="aspect-square bg-slate-200 rounded-3xl overflow-hidden shadow-xl border-4 border-white flex items-center justify-center text-slate-400">
+                    Profile Image
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+            <div class="max-w-3xl mx-auto text-lg text-slate-600 leading-relaxed space-y-6">
+                <p>
+                    I am currently pursuing a Bachelor of Technology in Web and Creative Media at the University of Vocational Technology (UNIVOTEC) in Sri Lanka. 
+                </p>
+                <p>
+                    My toolkit spans across the full stack and creative pipelines. Whether I'm architecting secure, ACID-compliant databases, designing user-centric interfaces, or diving into 3D modeling with Autodesk Maya, I love engineering systems that are both beautiful and bulletproof.
+                </p>
+                <div class="pt-6 flex flex-wrap gap-3 justify-center md:justify-start">
+                    <span class="px-4 py-2 bg-indigo-50 text-indigo-700 rounded-full text-sm font-semibold border border-indigo-100">Java / Spring Boot</span>
+                    <span class="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-semibold border border-blue-100">React / Vite</span>
+                    <span class="px-4 py-2 bg-teal-50 text-teal-700 rounded-full text-sm font-semibold border border-teal-100">SQL Server (DBA)</span>
+                    <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold">Tailwind CSS</span>
+                    <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold">3D Modeling (Maya)</span>
+                    <span class="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm font-semibold">DevOps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Featured Projects</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-100 flex flex-col">
+                    <div class="h-48 bg-slate-800 flex items-center justify-center relative">
+                        <svg class="w-16 h-16 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        <div class="absolute top-4 right-4 px-2 py-1 bg-green-500 text-white text-xs font-bold rounded shadow">Full-Stack</div>
+                    </div> 
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2">Industrial standard Banking Pipeline</h3>
+                        <p class="text-slate-600 mb-4 text-sm flex-1">An enterprise-grade transaction simulator. Features a Vite/React teller dashboard communicating via an isolated Java Spring Boot REST API to an ACID-compliant SQL Server database utilizing secure Stored Procedures.</p>
+                        
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[11px] font-bold tracking-wider uppercase text-slate-500 bg-slate-100 px-2 py-1 rounded">React</span>
+                            <span class="text-[11px] font-bold tracking-wider uppercase text-slate-500 bg-slate-100 px-2 py-1 rounded">Spring Boot</span>
+                            <span class="text-[11px] font-bold tracking-wider uppercase text-slate-500 bg-slate-100 px-2 py-1 rounded">SQL Server</span>
+                        </div>
+
+                        <a href="https://github.com/ashandhanushka660/univotec-bank-system" target="_blank" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800 transition-colors inline-flex items-center mt-auto">
+                            View Repository 
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-100 flex flex-col">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <span class="text-slate-400 font-medium">Image Placeholder</span>
+                    </div> 
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2">Sovereign Digital Wallet</h3>
+                        <p class="text-slate-600 mb-4 text-sm flex-1">A secure digital wallet prototype researched and developed for the AICON conference, exploring decentralized identity concepts.</p>
+                        <a href="#" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800 transition-colors inline-flex items-center mt-auto">
+                            View Details
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-100 flex flex-col">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <span class="text-slate-400 font-medium">Image Placeholder</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="text-xl font-bold mb-2">UoVT Navigator Bot</h3>
+                        <p class="text-slate-600 mb-4 text-sm flex-1">An intelligent chatbot built with n8n and Groq to streamline navigation and resource discovery for university portals.</p>
+                        <a href="#" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800 transition-colors inline-flex items-center mt-auto">
+                            View Details
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-slate-400 py-12 px-4 text-center">
+        <div class="max-w-6xl mx-auto flex flex-col items-center">
+            <h2 class="text-2xl font-bold text-white mb-6">Let's Connect</h2>
+            <p class="mb-8 max-w-md text-slate-400">Currently open for new opportunities and collaborations. Feel free to reach out!</p>
+            
+            <div class="flex gap-6 mb-12">
+                <a href="https://github.com/ashandhanushka660" target="_blank" class="hover:text-white transition-colors">
+                    <span class="sr-only">GitHub</span>
+                    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+                <a href="https://ashandhanushka.me" target="_blank" class="hover:text-white transition-colors">
+                    <span class="sr-only">Website</span>
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                </a>
+            </div>
+            
+            <p class="text-sm">&copy; 2026 Ashan Dhanushka. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
